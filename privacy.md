@@ -1,4 +1,4 @@
-# Privacy Policy – Pinterest SEO Expert
+# Privacy Policy – Studioizmir Pinterest SEO Expert
 
 **Effective date: December 12, 2026**
 
